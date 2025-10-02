@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="doc-title">Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="links-row">
+        <a href="index.html">Exercise 1</a>
+        <a href="exercise2.html" class="current">Exercise 2</a>
+    </div>
+    
+    <div id="btn-container">
+        <!-- buttons generated here by javascript -->
+    </div>
+
+    <div id="select-container">
+        <label for="colors">Choose a Color: </label>
+        <select name="colors" id="color-select" onchange="select(this)">
+            <option value=""></option>
+            <option value="red">Red</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+            <option value="random">Random</option>
+            <option value="reset">Reset</option>
+        </select>
+    </div>
+
+
+
+
+    <script src="exercise2.js"></script>
+</body>
+</html>
